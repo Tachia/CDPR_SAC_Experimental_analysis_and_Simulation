@@ -1,0 +1,27 @@
+# MATLAB
+*.asv
+*.mexa64
+*.mexmaci64
+*.mexw64
+*.mexw32
+*.slxc
+*.slxc
+*.mdl
+*.slx
+*.fig
+*.mat
+*.xml
+*.log
+*.out
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated figures
+experimental_figures/*.png
+experimental_figures/*.pdf
+simulation_figures/*.png
+simulation_figures/*.pdf
